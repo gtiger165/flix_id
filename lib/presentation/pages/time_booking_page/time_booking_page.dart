@@ -1,9 +1,9 @@
+import 'package:flix_id/authentication/presentation/providers/user_data/user_data_provider.dart';
 import 'package:flix_id/domain/entities/movie/movie_detail.dart';
 import 'package:flix_id/domain/entities/transaction/transaction.dart';
 import 'package:flix_id/presentation/extensions/build_context_extension.dart';
 import 'package:flix_id/presentation/misc/constants.dart';
 import 'package:flix_id/presentation/misc/methods.dart';
-import 'package:flix_id/presentation/providers/user_data/user_data_provider.dart';
 import 'package:flix_id/presentation/widgets/back_navigation_bar.dart';
 import 'package:flix_id/presentation/widgets/network_image_card.dart';
 import 'package:flutter/material.dart';

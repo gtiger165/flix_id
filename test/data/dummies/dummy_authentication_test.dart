@@ -1,4 +1,4 @@
-import 'package:flix_id/data/dummies/dummy_authentication.dart';
+import 'package:flix_id/authentication/authentication.dart';
 import 'package:flix_id/domain/entities/result/result.dart';
 import 'package:flutter_test/flutter_test.dart';
 

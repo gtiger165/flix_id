@@ -1,6 +1,6 @@
+import 'package:flix_id/authentication/presentation/providers/user_data/user_data_provider.dart';
 import 'package:flix_id/presentation/extensions/int_extension.dart';
 import 'package:flix_id/presentation/misc/methods.dart';
-import 'package:flix_id/presentation/providers/user_data/user_data_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

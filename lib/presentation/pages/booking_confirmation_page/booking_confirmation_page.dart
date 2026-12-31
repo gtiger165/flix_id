@@ -1,3 +1,4 @@
+import 'package:flix_id/authentication/presentation/providers/user_data/user_data_provider.dart';
 import 'package:flix_id/domain/entities/result/result.dart';
 import 'package:flix_id/domain/usecases/create_transaction/create_transaction.dart';
 import 'package:flix_id/domain/usecases/create_transaction/create_transaction_param.dart';
@@ -8,7 +9,6 @@ import 'package:flix_id/presentation/pages/booking_confirmation_page/methods/tra
 import 'package:flix_id/presentation/providers/router/router_provider.dart';
 import 'package:flix_id/presentation/providers/transaction_data/transaction_data_provider.dart';
 import 'package:flix_id/presentation/providers/usecases/create_transaction_provider.dart';
-import 'package:flix_id/presentation/providers/user_data/user_data_provider.dart';
 import 'package:flix_id/presentation/widgets/back_navigation_bar.dart';
 import 'package:flix_id/presentation/widgets/loading_button.dart';
 import 'package:flix_id/presentation/widgets/network_image_card.dart';

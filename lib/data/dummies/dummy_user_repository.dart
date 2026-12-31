@@ -1,8 +1,8 @@
 import 'dart:io';
 
-import 'package:flix_id/data/repositories/user_repository.dart';
+import 'package:flix_id/authentication/data/repositories/user_repository.dart';
+import 'package:flix_id/authentication/domain/entities/user.dart';
 import 'package:flix_id/domain/entities/result/result.dart';
-import 'package:flix_id/domain/entities/user/user.dart';
 
 class DummyUserRepository implements UserRepository {
   @override

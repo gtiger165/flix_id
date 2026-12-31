@@ -1,10 +1,10 @@
+import 'package:flix_id/authentication/domain/entities/user.dart';
+import 'package:flix_id/authentication/presentation/providers/user_data/user_data_provider.dart';
 import 'package:flix_id/domain/entities/result/result.dart';
 import 'package:flix_id/domain/entities/transaction/transaction.dart';
-import 'package:flix_id/domain/entities/user/user.dart';
 import 'package:flix_id/domain/usecases/get_transactions/get_transactions.dart';
 import 'package:flix_id/domain/usecases/get_transactions/get_transactions_param.dart';
 import 'package:flix_id/presentation/providers/usecases/get_transaction_provider.dart';
-import 'package:flix_id/presentation/providers/user_data/user_data_provider.dart';
 import 'package:flutter/widgets.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 

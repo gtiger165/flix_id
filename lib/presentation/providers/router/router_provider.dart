@@ -1,13 +1,13 @@
 import 'dart:io';
 
+import 'package:flix_id/authentication/presentation/pages/login_page/login_page.dart';
+import 'package:flix_id/authentication/presentation/pages/register_page/register_page.dart';
 import 'package:flix_id/domain/entities/movie/movie.dart';
 import 'package:flix_id/domain/entities/movie/movie_detail.dart';
 import 'package:flix_id/domain/entities/transaction/transaction.dart';
 import 'package:flix_id/presentation/pages/booking_confirmation_page/booking_confirmation_page.dart';
 import 'package:flix_id/presentation/pages/detail_page/detail_page.dart';
-import 'package:flix_id/presentation/pages/login_page/login_page.dart';
 import 'package:flix_id/presentation/pages/main_page/main_page.dart';
-import 'package:flix_id/presentation/pages/register_page/register_page.dart';
 import 'package:flix_id/presentation/pages/seat_booking_page/seat_booking_page.dart';
 import 'package:flix_id/presentation/pages/time_booking_page/time_booking_page.dart';
 import 'package:flix_id/presentation/pages/wallet_page/wallet_page.dart';
